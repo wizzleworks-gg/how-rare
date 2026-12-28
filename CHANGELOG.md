@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.120
+
+Rarity data refresh — snapshot as of 2026-12-28.
+
 ## 1.0.119
 
 Rarity data refresh — snapshot as of 2026-12-27.
